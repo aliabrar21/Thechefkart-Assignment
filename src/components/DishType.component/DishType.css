@@ -1,0 +1,65 @@
+.select-btns-conatiner {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px;
+  flex-wrap: wrap;
+  background: #fff;
+}
+
+.select-btns-conatiner button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 25px;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #f5f5f5;
+  color: #444;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  font-weight: bold;
+}
+
+.select-btns-conatiner button:focus {
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.stater-btn {
+  background: #ffe0b2;
+ 
+}
+
+.main_couese-btn {
+  background: #c8e6c9;
+  
+}
+
+.desert-btn {
+  background: #f8bbd0;
+  
+}
+
+.slides-btn {
+  background: #bbdefb;
+   
+}
+
+.stater-btn:focus {
+  background: #ff9800;
+}
+
+.main_couese-btn:focus {
+  background: #4caf50;
+}
+
+.desert-btn:focus {
+  background: #e91e63;
+}
+
+.sides-btn:focus {
+  background: #2196f3;
+}
+
