@@ -61,7 +61,7 @@ TheChefkart_FrontendAssignment/
 
 ### 1. Clone the repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/aliabrar21/Thechefkart-Assignment
 
 2. Navigate into the project folder
 cd TheChefkart_FrontendAssignment
@@ -92,7 +92,7 @@ Designed as a frontend-only assignment.
 
 👨‍💻 Author
 
-Sala Naga Siva Vinay
+Abrar Ali
 Frontend Developer | React.js Enthusiast
 
 Conclusion
